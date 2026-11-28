@@ -39,11 +39,11 @@ reset, which can reach the peer before it has read the alert
   AES-CBC with HMAC.
 
 ```goose
-import tls from "SorinS/tlsgoose@v0.9.4";
-import entropy from "SorinS/entropygoose@v0.9.4";   // tls needs it; the root declares it
-import bignum from "SorinS/bigmongoose@v0.9.4";
-import asn1 from "SorinS/asn1goose@v0.9.4";
-import x509 from "SorinS/x509goose@v0.9.4";
+import tls from "SorinS/tlsgoose@v0.9.5";
+import entropy from "SorinS/entropygoose@v0.9.5";   // tls needs it; the root declares it
+import bignum from "SorinS/bigmongoose@v0.9.5";
+import asn1 from "SorinS/asn1goose@v0.9.5";
+import x509 from "SorinS/x509goose@v0.9.5";
 import tls.schedule;
 import tls.record;
 
@@ -379,7 +379,7 @@ then protect TLS 1.2 records.
 ## Standards
 
 What this package implements, and where in it. The drafts are the
-versions Go 1.27 and OpenSSL 3.6 interoperate with.
+versions Go 1.27 and OpenSSL 4.1 interoperate with.
 
 | Specification | What | Where |
 |---|---|---|
