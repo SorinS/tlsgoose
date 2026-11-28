@@ -39,11 +39,11 @@ reset, which can reach the peer before it has read the alert
   AES-CBC with HMAC.
 
 ```goose
-import tls from "SorinS/tlsgoose@v0.9.1";
-import entropy from "SorinS/entropygoose@v0.9.1";   // tls needs it; the root declares it
-import bignum from "SorinS/bigmongoose@v0.9.1";
-import asn1 from "SorinS/asn1goose@v0.9.1";
-import x509 from "SorinS/x509goose@v0.9.1";
+import tls from "SorinS/tlsgoose@v0.9.4";
+import entropy from "SorinS/entropygoose@v0.9.4";   // tls needs it; the root declares it
+import bignum from "SorinS/bigmongoose@v0.9.4";
+import asn1 from "SorinS/asn1goose@v0.9.4";
+import x509 from "SorinS/x509goose@v0.9.4";
 import tls.schedule;
 import tls.record;
 
